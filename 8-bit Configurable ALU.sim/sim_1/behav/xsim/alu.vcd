@@ -1,0 +1,344 @@
+$date
+   Mon May 11 19:21:23 2026
+$end
+$version
+  2019.2
+$end
+$timescale
+  1ps
+$end
+$scope module tb_alu $end
+$var reg 1 ! clk $end
+$var reg 1 " rst_n $end
+$var reg 8 # ui_in [7:0] $end
+$var reg 8 $ uio_in [7:0] $end
+$var wire 8 % uo_out [7:0] $end
+$var wire 8 & uio_out [7:0] $end
+$var wire 8 ' uio_oe [7:0] $end
+$scope module uut $end
+$var wire 8 ( ui_in [7:0] $end
+$var wire 8 % uo_out [7:0] $end
+$var wire 8 ) uio_in [7:0] $end
+$var wire 8 & uio_out [7:0] $end
+$var wire 8 ' uio_oe [7:0] $end
+$var wire 1 * ena $end
+$var wire 1 + clk $end
+$var wire 1 , rst_n $end
+$var wire 8 - A [7:0] $end
+$var wire 8 . B [7:0] $end
+$var wire 4 / opcode [3:0] $end
+$var reg 9 0 result [8:0] $end
+$var reg 1 1 overflow $end
+$var wire 1 2 flag_carry $end
+$var wire 1 3 flag_zero $end
+$var wire 1 4 flag_negative $end
+$var wire 1 5 flag_overflow $end
+$var parameter 4 6 OP_ADD [3:0] $end
+$var parameter 4 7 OP_SUB [3:0] $end
+$var parameter 4 8 OP_AND [3:0] $end
+$var parameter 4 9 OP_OR [3:0] $end
+$var parameter 4 : OP_XOR [3:0] $end
+$var parameter 4 ; OP_NOT [3:0] $end
+$var parameter 4 < OP_SHL [3:0] $end
+$var parameter 4 = OP_SHR [3:0] $end
+$var parameter 4 > OP_INC [3:0] $end
+$var parameter 4 ? OP_DEC [3:0] $end
+$var parameter 4 @ OP_PASS [3:0] $end
+$upscope $end
+$scope task apply_op $end
+$var reg 8 A a [7:0] $end
+$var reg 4 B b_upper [3:0] $end
+$var reg 4 C op [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+0"
+b0 #
+b0 $
+b0 %
+b10 &
+b11111111 '
+b0 (
+b0 )
+1*
+0+
+0,
+b0 -
+b0 .
+b0 /
+b0 0
+01
+02
+13
+04
+05
+b0 6
+b1 7
+b10 8
+b11 9
+b100 :
+b101 ;
+b110 <
+b111 =
+b1000 >
+b1001 ?
+b1010 @
+bx A
+bx B
+bx C
+$end
+#5000
+1!
+1+
+#10000
+0!
+0+
+#15000
+1!
+1+
+#20000
+0!
+1"
+b1111 #
+b10000 $
+b11111 %
+b0 &
+b1111 (
+b10000 )
+0+
+1,
+b1111 -
+b10000 .
+b11111 0
+03
+b1111 A
+b1 B
+b0 C
+#25000
+1!
+1+
+#30000
+0!
+b11111111 #
+b0 $
+b11111111 %
+b1 &
+b11111111 (
+b0 )
+0+
+b11111111 -
+b0 .
+b11111111 0
+03
+14
+b11111111 A
+b0 B
+#35000
+1!
+1+
+#40000
+0!
+b100000 #
+b10001 $
+b10000 %
+b0 &
+b100000 (
+b10001 )
+0+
+b100000 -
+b10000 .
+b1 /
+b10000 0
+03
+04
+b100000 A
+b1 B
+b1 C
+#45000
+1!
+1+
+#50000
+0!
+b11111111 #
+b11110010 $
+b11110000 %
+b1 &
+b11111111 (
+b11110010 )
+0+
+b11111111 -
+b11110000 .
+b10 /
+b11110000 0
+03
+14
+b11111111 A
+b1111 B
+b10 C
+#55000
+1!
+1+
+#60000
+0!
+b1111 #
+b11110011 $
+b11111111 %
+b1111 (
+b11110011 )
+0+
+b1111 -
+b11 /
+b11111111 0
+03
+14
+b1111 A
+b11 C
+#65000
+1!
+1+
+#70000
+0!
+b11111111 #
+b11110100 $
+b1111 %
+b0 &
+b11111111 (
+b11110100 )
+0+
+b11111111 -
+b100 /
+b1111 0
+03
+04
+b11111111 A
+b100 C
+#75000
+1!
+1+
+#80000
+0!
+b10101010 #
+b101 $
+b1010101 %
+b10101010 (
+b101 )
+0+
+b10101010 -
+b0 .
+b101 /
+b1010101 0
+03
+b10101010 A
+b0 B
+b101 C
+#85000
+1!
+1+
+#90000
+0!
+b1 #
+b110 $
+b10 %
+b1 (
+b110 )
+0+
+b1 -
+b110 /
+b10 0
+03
+b1 A
+b110 C
+#95000
+1!
+1+
+#100000
+0!
+b10000000 #
+b111 $
+b1000000 %
+b10000000 (
+b111 )
+0+
+b10000000 -
+b111 /
+b1000000 0
+03
+b10000000 A
+b111 C
+#105000
+1!
+1+
+#110000
+0!
+b11111111 #
+b1000 $
+b0 %
+b110 &
+b11111111 (
+b1000 )
+0+
+b11111111 -
+b1000 /
+b100000000 0
+12
+13
+b11111111 A
+b1000 C
+#115000
+1!
+1+
+#120000
+0!
+b0 #
+b1001 $
+b11111111 %
+b101 &
+b0 (
+b1001 )
+0+
+b0 -
+b1001 /
+b111111111 0
+12
+03
+14
+b0 A
+b1001 C
+#125000
+1!
+1+
+#130000
+0!
+b10101011 #
+b1010 $
+b10101011 %
+b1 &
+b10101011 (
+b1010 )
+0+
+b10101011 -
+b1010 /
+b10101011 0
+02
+03
+14
+b10101011 A
+b1010 C
+#135000
+1!
+1+
+#140000
+0!
+0+
+#145000
+1!
+1+
+#150000
+0!
+0+
+#155000
+1!
+1+
